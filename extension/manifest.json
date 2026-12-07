@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "AdCheck by Ads Mentor",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Reads your Meta ad in Ads Manager and flags wording and creatives likely to be rejected, with the reason and a safer fix.",
   "permissions": [
     "sidePanel",
@@ -45,5 +45,5 @@
     "48": "icons/icon-48.png",
     "128": "icons/icon-128.png"
   },
-  "homepage_url": "https://adsmentor.in"
+  "homepage_url": "https://aiinmarketing.in/?utm_source=edge-addons&utm_medium=referral&utm_campaign=adcheck-extension&utm_content=extension-homepage"
 }

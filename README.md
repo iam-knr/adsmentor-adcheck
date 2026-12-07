@@ -29,7 +29,7 @@ A free Chrome side panel that reads your ad in Meta Ads Manager and flags wordin
 | LinkedIn Ads | Coming soon |
 
 ## Install (unpacked)
-1. Download `adcheck-extension-v0.5.0.zip` from [`docs/download`](docs/download) and unzip it. (Or clone this repo and use the `extension/` folder.)
+1. Download `adcheck-extension-v0.5.1.zip` from [`docs/download`](docs/download) and unzip it. (Or clone this repo and use the `extension/` folder.)
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the folder.
 4. Open an ad in Meta Ads Manager and click the AdCheck icon (or press `Alt+Shift+A`).
